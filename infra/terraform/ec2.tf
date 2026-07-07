@@ -66,6 +66,8 @@ resource "aws_instance" "app" {
     dnf install -y docker
     systemctl enable --now docker
     usermod -aG docker ec2-user
+    dnf install -y nginx
+    systemctl enable --now nginx
   EOF
 
   tags = {
