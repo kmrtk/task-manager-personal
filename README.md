@@ -176,7 +176,10 @@ Tasukumanejimento/
 │   ├── package.json
 │   └── vite.config.ts        # Vite 設定（API プロキシ含む）
 ├── nginx/
-│   └── nginx.conf            # nginx 設定（API プロキシ）
+│   └── nginx.conf            # nginx 設定（API プロキシ、ローカル開発用）
+├── infra/                    # AWSデプロイ用のインフラ構成
+│   ├── terraform/            # EC2・RDS等をコード管理（Terraform）
+│   └── docker/                # EC2上でのアプリ稼働用Docker Compose構成
 ├── docs/                     # 要件定義書
 │   ├── 01_purpose-usecase.md
 │   ├── 02_non-functional.md
@@ -184,9 +187,13 @@ Tasukumanejimento/
 │   ├── 04_functional.md
 │   ├── 05_environment.md
 │   ├── 06_prototype-design.md
-│   └── 07_prototype-review.md
+│   ├── 07_prototype-review.md
+│   ├── 08_github-flow.md
+│   └── 09_infrastructure.md  # AWSインフラ構成・デプロイの概要
 └── docker-compose.yml
 ```
+
+インフラ構成・デプロイの詳細は [docs/09_infrastructure.md](docs/09_infrastructure.md) を参照。
 
 ---
 
