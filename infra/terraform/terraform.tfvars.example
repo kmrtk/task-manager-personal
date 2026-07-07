@@ -1,0 +1,5 @@
+# このファイルをコピーして terraform.tfvars を作成し、実際の値を設定する
+# terraform.tfvars は .gitignore 対象のためコミットされない
+
+ssh_public_key_path = "~/.ssh/tasukumanejimento.pub"
+my_ip_cidr          = "203.0.113.1/32" # 自分のグローバルIPに置き換える
